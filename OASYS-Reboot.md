@@ -11,8 +11,8 @@ orange canvas package.
    on a created OWWidget instance.
    * -> WidgetManager remains implemented in OASYS so this is not a problem.
 
-4. SignalManager enforces custom signal ordering (OWWidget.process_last flag).
-   * -> Subclass
+4. WidgetsSignalManager enforces custom signal ordering (OWWidget.process_last flag).
+   * -> WidgetsSignalManager remains in OASYS.
 
 5. Extra undo-able SchemeDocument.setWorkingDirectory method.
    * -> The method is only ever called by the main window. Create the
@@ -40,4 +40,20 @@ orange canvas package.
     * ...
 
 13. 'output/default-working-directory' in the `config.spec` settings.
-   
+
+14. CanvasMainWindow.set_menu_registry
+
+15. CanvasMainWindow.load_scheme returns a QDialog.Status, all methods calling it
+    check or return this value.
+    * -> This method signature has also been implemented in orange canvas package.
+
+16. The canvas graphics NodeItem's styling in selected state, uses a more saturated color.
+    * -> Unresolved, needs better selection state indication in orange canvas package.
+
+17. Hardcoded stylesheet in SchemeEdit (without it the Plastique style displays the
+    context menu in a black text on black background; why?).
+
+18. preview.scanner.scheme_svg_thumbnail and `ignore_working_directory`
+    * -> See #8
+
+
