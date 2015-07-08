@@ -31,7 +31,7 @@ orange canvas package.
    * -> `__main__.py` remains in OASYS so this is not a problem.
 
 10. Workflow info/properties dialog has an extra Working directory edit control.
-    * -> Subclass an insert the control into the dialog's layout.
+    * -> Subclass and insert the control into the dialog's layout.
 
 11. Welcome dialog has no 'Show at startup' check box
     * -> Subclass, find the widget's bottom bar by it's object name and hide it.
@@ -50,8 +50,8 @@ orange canvas package.
 16. The canvas graphics NodeItem's styling in selected state, uses a more saturated color.
     * -> Unresolved, needs better selection state indication in orange canvas package.
 
-17. Hardcoded stylesheet in SchemeEdit (without it the Plastique style displays the
-    context menu in a black text on black background; why?).
+17. Hardcoded stylesheet in SchemeEdit's context menu (without it the Plastique style displays the
+    context menu as black text on black background; why?).
 
 18. preview.scanner.scheme_svg_thumbnail and `ignore_working_directory`
     * -> See #8
