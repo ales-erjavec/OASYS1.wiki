@@ -5,7 +5,8 @@ orange canvas package.
    * -> Moved the property definition into a OASYSScheme subclass.
 
 2. Scheme workflow model allows cyclic connections.
-   * -> Override the relevant methods in OASYSScheme subclass.
+   * -> <del>Override the relevant methods in OASYSScheme subclass.</del>
+   * -> Add support for cyclic connections in base workflow model.
 
 3. WidgetManager has an extra responsibility of setting the working directory
    on the created OWWidget instance.
